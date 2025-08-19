@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "394498192731",
+    "project_id": "habitly-project",
+    "storage_bucket": "habitly-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394498192731:android:e6a79e8935bc36c51cd67e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADiuBIis-tf04N5TNUbRx3KL1x-78axck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394498192731:android:d9e49bf37bccdc921cd67e",
+        "android_client_info": {
+          "package_name": "com.example.habitly_fixed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADiuBIis-tf04N5TNUbRx3KL1x-78axck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394498192731:android:dda2eca5e1462cde1cd67e",
+        "android_client_info": {
+          "package_name": "com.example.habitly_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADiuBIis-tf04N5TNUbRx3KL1x-78axck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394498192731:android:2b7362ee621d0f331cd67e",
+        "android_client_info": {
+          "package_name": "com.example.habitly_project_complete"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADiuBIis-tf04N5TNUbRx3KL1x-78axck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394498192731:android:95a4bba43c4102281cd67e",
+        "android_client_info": {
+          "package_name": "com.habitly.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADiuBIis-tf04N5TNUbRx3KL1x-78axck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
